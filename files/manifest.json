@@ -538,7 +538,7 @@
       "bytes": 2680673,
       "source": "{pr}/assets/library/derived/taurus-parry_cross/loop_16x9.mp4",
       "op": "gif_preview",
-      "key": "f7fd5ac1ef09271cd4f2791ea0bffdc30f11796f",
+      "key": "dfb51ef165789c90d478e583eba7c33b7565cbc1",
       "width": 480,
       "height": 270,
       "gif": {
@@ -551,7 +551,7 @@
       "bytes": 3785220,
       "source": "{pr}/assets/library/derived/taurus-parry_cross/loop_16x9.mp4",
       "op": "copy",
-      "key": "70871a273e37744eafab7347612d6076b87c2327",
+      "key": "a410e7cc8c727ea1fbb7516b8f7c95b9d7084857",
       "width": 1280,
       "height": 720,
       "duration": 8
@@ -561,7 +561,7 @@
       "bytes": 6886952,
       "source": "{pr}/assets/library/derived/taurus-parry_cross/loop.gif",
       "op": "copy",
-      "key": "bf6d721cc261cd6dab128d390903a4625e291e04",
+      "key": "ceab0a83c31a4c38b2c0bd52f9f73d3cc36c95bf",
       "width": 616,
       "height": 347
     },
