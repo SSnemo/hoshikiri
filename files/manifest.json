@@ -399,82 +399,82 @@
     },
     {
       "path": "characters/aries.png",
-      "bytes": 496978,
+      "bytes": 362082,
       "source": "{game}/assets/live2d/aries/idle.mp4",
       "op": "boss_png",
-      "key": "76d33a2982eee088349536477687f363daefed4f",
+      "key": "f8679d0f8fc40232b811ac5dfe53198c2ab1bd30",
       "width": 480,
       "height": 1056
     },
     {
       "path": "characters/cancer.png",
-      "bytes": 671705,
+      "bytes": 462342,
       "source": "{game}/assets/live2d/cancer/idle.mp4",
       "op": "boss_png",
-      "key": "1c051ebe1c72385a26747bfb9986d5adceb3842a",
+      "key": "5c4d9d6e9fa42c0ec6e534d31b3b72ec9506ccc6",
       "width": 560,
       "height": 976
     },
     {
       "path": "characters/gemini.png",
-      "bytes": 776885,
+      "bytes": 507904,
       "source": "{game}/assets/live2d/gemini/idle.mp4",
       "op": "boss_png",
-      "key": "b101a8453186b961390702dae465bf51428ef223",
+      "key": "e3542aa079426283e534ff639de17523394f9515",
       "width": 688,
       "height": 880
     },
     {
       "path": "characters/preview/aries.png",
-      "bytes": 272708,
+      "bytes": 213068,
       "source": "files/characters/aries.png",
       "op": "png_preview",
-      "key": "3e9bfdb7ff9bed1dcd9309612adde333cbc28fd2",
+      "key": "881f67433f7090d6343e8c903f0f48cd5c60fcf8",
       "width": 320,
       "height": 704
     },
     {
       "path": "characters/preview/cancer.png",
-      "bytes": 267272,
+      "bytes": 208239,
       "source": "files/characters/cancer.png",
       "op": "png_preview",
-      "key": "18cfd1feb50ffca6af666d52ee551a32f79439bf",
+      "key": "63e35be138c74b1ad1598846924a5a66ae2acd3e",
       "width": 320,
       "height": 558
     },
     {
       "path": "characters/preview/gemini.png",
-      "bytes": 234871,
+      "bytes": 176271,
       "source": "files/characters/gemini.png",
       "op": "png_preview",
-      "key": "4e40078673b8a21fef2803b852664225188ccf0a",
+      "key": "3b74b28a125e7e82d4644393a5d04d6e35fe0983",
       "width": 320,
       "height": 410
     },
     {
       "path": "characters/preview/taurus.png",
-      "bytes": 306068,
+      "bytes": 233387,
       "source": "files/characters/taurus.png",
       "op": "png_preview",
-      "key": "c209752a91c2cecffd45b07f6f4560a8bee0ae98",
+      "key": "13f250cdf2cc4dcd0b0ad5fecc3e6f4797512ed3",
       "width": 320,
       "height": 610
     },
     {
       "path": "characters/taurus.png",
-      "bytes": 654247,
+      "bytes": 460777,
       "source": "{game}/assets/live2d/taurus/idle.mp4",
       "op": "boss_png",
-      "key": "820b8407f3adb35709c39c53f323e5cd369bb625",
+      "key": "388f1cdedb003825c67d82ec82618afdfd61c3d8",
       "width": 528,
       "height": 1008
     },
     {
       "path": "clips/aries_row_sweep_parry_480.gif",
-      "bytes": 2920242,
+      "bytes": 3045838,
       "source": "{pr}/assets/library/derived/aries-parry_cross/loop_16x9.mp4",
       "op": "gif_preview",
-      "key": "1e2f40e8ffd0c4811ad679e4dcb411c21c0b8d93",
+      "key": "a52140171cb8b5037232c855590e90eb4fcc4d0a",
       "width": 480,
       "height": 270,
       "gif": {
@@ -484,29 +484,29 @@
     },
     {
       "path": "clips/aries_row_sweep_parry_720p.mp4",
-      "bytes": 6563664,
+      "bytes": 6705264,
       "source": "{pr}/assets/library/derived/aries-parry_cross/loop_16x9.mp4",
       "op": "copy",
-      "key": "c413fc1935e2d22d32df0b5b109270fcdb216778",
+      "key": "19ae89f5d6ab7bbf00716ee6f0a6d7e748c2ebaa",
       "width": 1280,
       "height": 720,
-      "duration": 8
+      "duration": 9
     },
     {
       "path": "clips/aries_row_sweep_parry_hd.gif",
-      "bytes": 5992978,
+      "bytes": 6113143,
       "source": "{pr}/assets/library/derived/aries-parry_cross/loop.gif",
       "op": "copy",
-      "key": "58a358d7f6e1165366205ecce50fed0b3c7b6438",
+      "key": "ae5e5399ff5206f8de469022c6aa83f8620ff875",
       "width": 616,
       "height": 347
     },
     {
       "path": "clips/tarot_draft_natal_charts_480.gif",
-      "bytes": 744599,
+      "bytes": 488009,
       "source": "{pr}/assets/library/derived/aries-build/loop_16x9.mp4",
       "op": "gif_preview",
-      "key": "34d648a791c89a5b7e1c3b2b6cc8bd6b7e892321",
+      "key": "92befcbaf47e3109a51786b9d7a5cdb24789b88e",
       "width": 480,
       "height": 270,
       "gif": {
@@ -516,20 +516,20 @@
     },
     {
       "path": "clips/tarot_draft_natal_charts_720p.mp4",
-      "bytes": 475553,
+      "bytes": 308401,
       "source": "{pr}/assets/library/derived/aries-build/loop_16x9.mp4",
       "op": "copy",
-      "key": "769d4d01778493ee68f7d905c813eb9796fa5c48",
+      "key": "3d2054a6f760f953ef40150bf25da9a608e3aa6e",
       "width": 1280,
       "height": 720,
-      "duration": 8
+      "duration": 6.5
     },
     {
       "path": "clips/tarot_draft_natal_charts_hd.gif",
-      "bytes": 1530520,
+      "bytes": 840334,
       "source": "{pr}/assets/library/derived/aries-build/loop.gif",
       "op": "copy",
-      "key": "d71b5eacd141bd4e3b194b91a5f5b7fdde674eaf",
+      "key": "b52f32f9f8d1881cc30797c25b65cd497e828e26",
       "width": 616,
       "height": 347
     },
